@@ -1,0 +1,47 @@
+{
+  "machines": {
+    "home-pc": {
+      "projects_root": "C:/Users/you/Projects",
+      "claude_projects": "C:/Users/you/.claude/projects",
+      "ssh_host": "home-pc",
+      "python": "python",
+      "repo_path": "C:/Users/you/Projects/chief-of-staff"
+    },
+    "laptop": {
+      "projects_root": "~/Projects",
+      "claude_projects": "~/.claude/projects",
+      "ssh_host": "laptop",
+      "python": "python3",
+      "repo_path": "~/Projects/chief-of-staff",
+      "enabled": false
+    }
+  },
+  "projects": [
+    {
+      "id": "storefront",
+      "name": "Storefront",
+      "remote": "you/storefront",
+      "repos": ["storefront"],
+      "memory": ["C--Users-you-Projects-storefront"],
+      "session_cwds": ["storefront"]
+    },
+    {
+      "id": "data-pipeline",
+      "name": "Data pipeline",
+      "remote": "you/data-pipeline",
+      "repos": ["data-pipeline"],
+      "memory": ["C--Users-you-Projects-data-pipeline"],
+      "session_cwds": ["data-pipeline"],
+      "note": "Example project. The storefront reads the pipeline's nightly export, so a change to its format is a cross-project risk."
+    },
+    {
+      "id": "mobile-app",
+      "name": "Mobile app",
+      "remote": "you/mobile-app",
+      "repos": ["mobile-app"],
+      "memory": ["C--Users-you-Projects-mobile-app"],
+      "session_cwds": ["mobile-app"],
+      "active": false
+    }
+  ]
+}
